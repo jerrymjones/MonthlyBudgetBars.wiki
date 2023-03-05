@@ -2,27 +2,17 @@
 
 ![Budget Bars with data](https://user-images.githubusercontent.com/19445409/221466609-7949d222-d816-457c-b13d-68379106b9a8.png)
 
-Monthly Budget Report is an extension for the [Moneydance](https://moneydance.com/)
-Personal Finance app to help you report how well you are meeting your monthly spending 
-goals. The main reason to use this extension instead of the built in Moneydance 
-budget report is that this extension properly handles negative budget amounts.
-I see a budget as being fluid throughout the year. Budget amounts always need
-to be updated throughout the year as spending changes and I like to be able to 
-borrow from categories I'm under spending while allocating the extra to categories
-that are becoming overspent. There may also be special occasions, such as when someone
-refunds part of the money spent earlier in the year that you may need to enter a 
-negative budget amount so that the budget accurately reflects the changes. An
-example would be for car insurance. At times our insurer may issue a refund of
-some of the earlier premium based on conditions during the year. Of course I 
-could just adjust the earlier amounts to get to the proper amount spent but I'd
-rather be able to track exactly what happened in the budget. If you don't want 
-that ability, you may just want to use the default Moneydance budget report.
+Monthly Budget Bars is an extension for the [Moneydance](https://moneydance.com/)
+Personal Finance app to create a summary page widget to help you track how well
+you are meeting your spending goals. 
 
-**Note** that Monthly Budget Report will only work with budgets created with a
+**Note** that Monthly Budget Bars will only work with budgets created with a
 Monthly period. These can be created in the normal Moneydance way or you can use
 my companion extension [Monthly Budget Editor](https://github.com/jerrymjones/MonthlyBudgetEditor) which
 allows for negative budget amounts along with easy entry of budget amounts in 
-a compact spreadsheet style format.
+a compact spreadsheet style format. I have also created another companion extension called
+[Monthly Budget Report](https://github.com/jerrymjones/MonthlyBudgetReport) which also
+supports negative budget amounts.
 
 # Why use Monthly Budget Bars
 
