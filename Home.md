@@ -19,6 +19,7 @@ supports negative budget amounts.
 * Properly handles negative budget amounts
 * Can display "virtual" income and expense roll up bars.
 * Properly handles non-budgeted and no money spent amounts and displays them properly. (No “Out of date” warnings.)
+* This extension like the others, fully supports mixed currencies.
 * Doesn’t try to calculate partial month budgets
 
 # Known Limitations
