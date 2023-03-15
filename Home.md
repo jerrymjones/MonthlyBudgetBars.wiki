@@ -24,7 +24,6 @@ supports negative budget amounts.
 # Known Limitations
 
 * Only monthly budgets can be used with this extension.
-* Mixed currencies are also not supported and in fact I have only tested this using US dollars. It should work with other currencies but when problems are found, please submit an [issue](https://github.com/jerrymjones/MonthlyBudgetBars/issues) with details.
 * This extension works best if your computer has at least a 1280 x 720 minimum display resolution.
 
 # Using Monthly Budget Bars
