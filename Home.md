@@ -53,6 +53,10 @@ supports negative budget amounts.
 
 ![Budget Bars with data](https://user-images.githubusercontent.com/19445409/222929538-f4c80daf-13e4-4ad4-83ea-78d8f4f35b88.png)
 
+Example of budget bars with **Use the category currency to display values** checked:
+
+![Budget Bars with mixed currencies](https://user-images.githubusercontent.com/19445409/226142577-88f3e237-6747-4966-9ba0-8ab21ece9419.png)
+
 # Display period
 
 ![Period Selection](https://user-images.githubusercontent.com/19445409/222929580-298edcbc-39c1-4c8d-8abc-4432e5e9e369.png)
@@ -76,7 +80,9 @@ If _Show all ancestors_ **is not** selected only direct children of the category
 
 If _Show all ancestors_ **is** selected all ancestors of the category selected for the budget bar will be shown. 
 
-Since the number of categories can get to be more than can be displayed, any ancestor category with a zero budget and a zero actual spending amount will not be displayed. Unlike [Monthly Budget Report](https://github.com/jerrymjones/MonthlyBudgetReport) and [Monthly Budget Editor](https://github.com/jerrymjones/MonthlyBudgetEditor) which treat categories with children as roll up categories that display the totals of the children below them, **Monthly Budget Bars** displays in the popup the details that make up the totals displayed for the budget bar, in other words, the budget bar itself is the roll up. If you add up each column in the popup - spent, remaining, or budget, the totals for each column should be the same as the values for the same items displayed by the budget bar itself. In the examples above if you add up $444 plus $310 you arrive at the $754 displayed as the Spent amount of the budget bar. However, if displaying values using the category currencies, the columns won’t add up if there are mixed currencies rolling up or if the parent category is using a different currency than the children since they are shown in different currencies.
+Since the number of categories can get to be more than can be displayed, any ancestor category with a zero budget and a zero actual spending amount will not be displayed. Unlike [Monthly Budget Report](https://github.com/jerrymjones/MonthlyBudgetReport) and [Monthly Budget Editor](https://github.com/jerrymjones/MonthlyBudgetEditor) which treat categories with children as roll up categories that display the totals of the children below them, **Monthly Budget Bars** displays in the popup the details that make up the totals displayed for the budget bar, in other words, the budget bar itself is the roll up. If you add up each column in the popup - spent, remaining, or budget, the totals for each column should be the same as the values for the same items displayed by the budget bar itself. In the examples above if you add up $444 plus $310 you arrive at the $754 displayed as the Spent amount of the budget bar. However, if displaying values using the category currencies, the columns won’t add up if there are mixed currencies rolling up or if the parent category is using a different currency than the children since they are shown in different currencies. The example below shows this.
+
+![Budget Bars Foreign Test Popup](https://user-images.githubusercontent.com/19445409/226142416-123394b8-85e1-4824-8deb-bf21c2ec186c.png)
 
 # Budgeting or assigning transactions to a parent category
 
