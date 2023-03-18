@@ -19,8 +19,8 @@ supports negative budget amounts.
 * Properly handles negative budget amounts
 * Can display "virtual" income and expense roll up bars.
 * Properly handles non-budgeted and no money spent amounts and displays them properly. (No “Out of date” warnings.)
-* This extension like the others, fully supports mixed currencies.
-* Doesn’t try to calculate partial month budgets
+* This extension fully supports mixed currencies.
+* Doesn’t try to calculate prorated partial month budgets
 
 # Known Limitations
 
@@ -47,7 +47,7 @@ supports negative budget amounts.
 
 7. In the edit dialog (as seen below) you will need to configure the budget bar widget to suit your needs. First, select the budget to use from the list of available monthly budgets. If **Show full category names** is checked, each budget bar will show a full name rather than a short name. For example, **Auto:Fuel** rather than just **Fuel**. **Show all ancestors on the budget bar tooltips** will enable ancestor level details in the hover tooltips. See [Tooltips](https://github.com/jerrymjones/MonthlyBudgetBars/wiki#tooltips) later in the Wiki page. When selected, **Use the category currency to display values** will show each category in the currency selected for that category. If not selected, any categories set to use a different currency will be converted to the base currency before being displayed. The **Warning** and **Over Budget** sliders set limits in percentages where a budget bar will display in orange (warning) or red (over budget). Finally, you can add categories from the **Available Categories** list to the **Selected Categories** list. **Selected Categories** will be displayed in the widget. These items can be moved up or down or removed as desired. Click *Save* when everything is configured as you want it.
 
-![Screenshot_20230314_204428](https://user-images.githubusercontent.com/19445409/225191973-eabd8ff5-e776-4dee-87e6-d13ea107b4c4.png)
+![Budget Bar Edit Window](https://user-images.githubusercontent.com/19445409/226141661-8a4c6e6d-a22d-4a05-ad4b-bf6ee974dadd.png)
 
 8. You should now see your selected budget bars displayed on the Summary Page.
 
@@ -76,7 +76,7 @@ If _Show all ancestors_ **is not** selected only direct children of the category
 
 If _Show all ancestors_ **is** selected all ancestors of the category selected for the budget bar will be shown. 
 
-Since the number of categories can get to be more than can be displayed, any ancestor category with a zero budget and a zero actual spending amount will not be displayed. Unlike [Monthly Budget Report](https://github.com/jerrymjones/MonthlyBudgetReport) and [Monthly Budget Editor](https://github.com/jerrymjones/MonthlyBudgetEditor) which treat categories with children as roll up categories which display the totals of the children below them, **Monthly Budget Bars** displays in the popup the details that make up the totals displayed for the budget bar, in other words, the budget bar itself is the roll up. If you add up each column in the popup - spent, remaining, or budget, the totals for each column should be the same as the values for the same items displayed by the budget bar itself. In the examples above if you add up $444 plus $310 you arrive at the $754 displayed as the Spent amount of the budget bar.
+Since the number of categories can get to be more than can be displayed, any ancestor category with a zero budget and a zero actual spending amount will not be displayed. Unlike [Monthly Budget Report](https://github.com/jerrymjones/MonthlyBudgetReport) and [Monthly Budget Editor](https://github.com/jerrymjones/MonthlyBudgetEditor) which treat categories with children as roll up categories that display the totals of the children below them, **Monthly Budget Bars** displays in the popup the details that make up the totals displayed for the budget bar, in other words, the budget bar itself is the roll up. If you add up each column in the popup - spent, remaining, or budget, the totals for each column should be the same as the values for the same items displayed by the budget bar itself. In the examples above if you add up $444 plus $310 you arrive at the $754 displayed as the Spent amount of the budget bar. However, if displaying values using the category currencies, the columns won’t add up if there are mixed currencies rolling up or if the parent category is using a different currency than the children since they are shown in different currencies.
 
 # Budgeting or assigning transactions to a parent category
 
