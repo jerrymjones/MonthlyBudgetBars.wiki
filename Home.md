@@ -1,5 +1,7 @@
 # Introducing Monthly Budget Bars
 
+## WARNING! As of 1/1/2024 I am no longer maintaining this code. It is freely available for someone else to pick up and maintain.
+
 ![Budget Bars with data](https://user-images.githubusercontent.com/19445409/221466609-7949d222-d816-457c-b13d-68379106b9a8.png)
 
 Monthly Budget Bars is an extension for the [Moneydance](https://moneydance.com/)
